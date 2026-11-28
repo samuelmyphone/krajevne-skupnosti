@@ -3,7 +3,7 @@
   "albo": {
    "ok": true,
    "aggiornato": "2026-11-28",
-   "voci": 15
+   "voci": 12
   },
   "rss": {
    "ok": true,
@@ -13,7 +13,7 @@
   "meteo": {
    "ok": true,
    "aggiornato": "2026-11-28",
-   "voci": 1
+   "voci": 2
   }
  },
  "meteo": [
@@ -23,6 +23,13 @@
    "it": "Vento",
    "onset": "2026-11-28T09:00:00+00:00",
    "expires": "2026-11-28T23:59:00+00:00"
+  },
+  {
+   "level": "yellow",
+   "sl": "Veter",
+   "it": "Vento",
+   "onset": "2026-11-30T00:00:00+00:00",
+   "expires": "2026-11-30T22:59:00+00:00"
   }
  ],
  "albo": [
@@ -228,56 +235,6 @@
     "m_sl": "Zaradi postavitve in poznejše odstranitve božičnih lučk"
    },
    "txt": "arhiv/akti/2026/2026-11-18_ordinanza_85-2026_ordinanza-temporanea-in-linea-di-viabilita-limitaz.txt"
-  },
-  {
-   "id": "albo-10090559",
-   "src": "albo",
-   "cat": "lavori",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "921/2026",
-   "it": "Realizzazione congiunta del calendario “pod oljkami v bregu - sotto gli ulivi della valle del breg 2027“ con il consorzio olio – konzorcij olja tergeste d.o.p. decisione a contrarre: affidamento servizio di stampa all’operatore economico b.b. snc di bandi cinzia & c. di San Dorligo della Valle-Dolina.",
-   "sl": "",
-   "date": "2026-11-13",
-   "until": "2026-11-28",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "fase": "affidamento",
-   "txt": "arhiv/akti/2026/2026-11-13_determinazione_921-2026_realizzazione-congiunta-del-calendario-pod-oljkami.txt"
-  },
-  {
-   "id": "albo-10090465",
-   "src": "albo",
-   "cat": "bp",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "918/2026",
-   "it": "Lavori di installazione di cestini stradali e distributori di sachetti igienici con cestino per le deiezioni canine nell’ambito del processo del bilancio partecipativo e lavori di realizzazione della segnaletica orizzontale e fornitura e posa in opera di uno specchio parabolico presso il nuovo centro comunale di raccolta dei rifiuti. Decisione a contrarre: affidamento dei lavori all’operatore economico segnaletika s.r.l. di San Dorligo della Valle - Dolina.",
-   "sl": "",
-   "date": "2026-11-13",
-   "until": "2026-11-28",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "fase": "affidamento",
-   "pdf": "arhiv/akti/2026/2026-11-13_determinazione_918-2026_lavori-di-installazione-di-cestini-stradali-e-dist.pdf",
-   "txt": "arhiv/akti/2026/2026-11-13_determinazione_918-2026_lavori-di-installazione-di-cestini-stradali-e-dist.txt"
-  },
-  {
-   "id": "albo-10090377",
-   "src": "albo",
-   "cat": "prilike",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "913/2026",
-   "it": "Contributi per la promozione del patrimonio geologico e della geodiversità nel territorio regionale ai sensi dell’art.18 della legge regionale 15/2016. Progetto geoglinščica / georosandra - riserva naturale regionale della Val Rosandra – Dolina glinščice. Decisione a contrarre: servizi di progettazione, produzione di contenuti, comunicazione e fornitura di attrezzature tecnologiche nell’ambito del progetto. Affidamento dei servizi all’operatore economico divulgando s.r.l. di trieste.",
-   "sl": "",
-   "date": "2026-11-13",
-   "until": "2026-11-28",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
   },
   {
    "id": "albo-10067196",
