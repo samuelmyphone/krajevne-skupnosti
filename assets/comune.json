@@ -2,28 +2,21 @@
  "stato": {
   "albo": {
    "ok": true,
-   "aggiornato": "2026-11-28",
+   "aggiornato": "2026-11-29",
    "voci": 12
   },
   "rss": {
    "ok": true,
-   "aggiornato": "2026-11-28",
+   "aggiornato": "2026-11-29",
    "voci": 21
   },
   "meteo": {
    "ok": true,
-   "aggiornato": "2026-11-28",
-   "voci": 2
+   "aggiornato": "2026-11-29",
+   "voci": 1
   }
  },
  "meteo": [
-  {
-   "level": "yellow",
-   "sl": "Veter",
-   "it": "Vento",
-   "onset": "2026-11-28T09:00:00+00:00",
-   "expires": "2026-11-28T23:59:00+00:00"
-  },
   {
    "level": "yellow",
    "sl": "Veter",
