@@ -2,17 +2,17 @@
  "stato": {
   "albo": {
    "ok": true,
-   "aggiornato": "2026-11-29",
-   "voci": 12
+   "aggiornato": "2026-11-30",
+   "voci": 14
   },
   "rss": {
    "ok": true,
-   "aggiornato": "2026-11-29",
+   "aggiornato": "2026-11-30",
    "voci": 21
   },
   "meteo": {
    "ok": true,
-   "aggiornato": "2026-11-29",
+   "aggiornato": "2026-11-30",
    "voci": 1
   }
  },
@@ -26,6 +26,38 @@
   }
  ],
  "albo": [
+  {
+   "id": "albo-10112262",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Sklep odbora",
+   "tipo_it": "Delibera di Giunta",
+   "tipologia": "Deliberazioni giuntali",
+   "num": "135/2026",
+   "it": "Autorizzazione al sindaco a presentare alla Regione autonoma friuli venezia giulia domanda per la concessione di finanziamenti previsti dalla l.r. 13/2024 art. 9, comma 157, come modificato dall’art. 9, comma 45, della l.r. 12/2026 per la realizzazione di interventi in materia di sicurezza urbana, potenziamento dei sistemi di videosorveglianza e interconnessione delle sale operative.",
+   "sl": "Pooblastilo županu, da predloži na avtonomno deželo furlanijo - julijsko krajino vlogo za dodelitev finančnih sredstev, ki jih predvideva 157. odstavek 9. člena dz 13/2024, kot je bil spremenjen s 45. odstavkom 9. člena dz 12/2026 za izvedbo ukrepov na področju urbane varnosti, nadgradnjo sistemov videonadzora in sistemov povezovanja operativnih centrov.",
+   "date": "2026-11-30",
+   "until": "2026-12-14",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "txt": "arhiv/akti/2026/2026-11-30_delibera-di-giunta_135-2026_autorizzazione-al-sindaco-a-presentare-alla-region.txt"
+  },
+  {
+   "id": "albo-10112256",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Sklep odbora",
+   "tipo_it": "Delibera di Giunta",
+   "tipologia": "Deliberazioni giuntali",
+   "num": "128/2026",
+   "it": "Destinazione proventi derivanti dalle sanzioni amministrative ai sensi dell’art. 208 del D.Lgs. 30 aprile 1992, n. 285 – codice della strada per l’anno 2027.",
+   "sl": "Uporaba prihodkov od upravnih sankcij v skladu z 208. členom zu št. 285 z dne 30. 4. 1992, cestnoprometnega zakonika, za leto 2027.",
+   "date": "2026-11-30",
+   "until": "2026-12-14",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "txt": "arhiv/akti/2026/2026-11-30_delibera-di-giunta_128-2026_destinazione-proventi-derivanti-dalle-sanzioni-amm.txt"
+  },
   {
    "id": "albo-10114071",
    "src": "albo",
