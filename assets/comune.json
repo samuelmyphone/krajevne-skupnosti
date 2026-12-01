@@ -2,30 +2,137 @@
  "stato": {
   "albo": {
    "ok": true,
-   "aggiornato": "2026-11-30",
-   "voci": 14
+   "aggiornato": "2026-12-01",
+   "voci": 21
   },
   "rss": {
    "ok": true,
-   "aggiornato": "2026-11-30",
+   "aggiornato": "2026-12-01",
    "voci": 21
   },
   "meteo": {
    "ok": true,
-   "aggiornato": "2026-11-30",
-   "voci": 1
+   "aggiornato": "2026-12-01",
+   "voci": 0
   }
  },
- "meteo": [
-  {
-   "level": "yellow",
-   "sl": "Veter",
-   "it": "Vento",
-   "onset": "2026-11-30T08:00:00+00:00",
-   "expires": "2026-11-30T23:59:00+00:00"
-  }
- ],
+ "meteo": [],
  "albo": [
+  {
+   "id": "albo-10120249",
+   "src": "albo",
+   "cat": "avvisi",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "1002/2026",
+   "it": "Servizio di stampa, imbustamento e postalizzazione atti di accertamento TARI 2021",
+   "sl": "",
+   "date": "2026-12-01",
+   "until": "2026-12-16",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
+  },
+  {
+   "id": "albo-10120149",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "999/2026",
+   "it": "Determinazione a contrarre l’impegno di spesa ed affidamento diretto ai sensi dell’art. 50, c. 1, lett. B), del D.Lgs. n. 36 del 31 marzo 2023 dei lavori di sistemazione di un’area pubblica, di una stradina pedonale e montaggio di tre fontanelle in pietra nel territorio comunale, alla ditta mg group s.r.l..",
+   "sl": "",
+   "date": "2026-12-01",
+   "until": "2026-12-16",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "fase": "affidamento",
+   "txt": "arhiv/akti/2026/2026-12-01_determinazione_999-2026_determinazione-a-contrarre-limpegno-di-spesa-ed-af.txt"
+  },
+  {
+   "id": "albo-10120147",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "998/2026",
+   "it": "Determinazione a contrarre l’impegno di spesa e affidamento di servizi extracanone di manutenzione degli immobili e degli impianti in uso all’amministrazione comunale mediante adesione alla convenzione stipulata tra la centrale unica di committenza della Regione autonoma friuli-venezia giulia ed il raggruppamento temporaneo d’imprese composto dalle ditte hera servizi energia s.p.a. (capogruppo mandataria), consorzio integra (impresa mandante) e kineo energy & facility s.r.l. (consorziata esecutrice di consorzio integra).",
+   "sl": "",
+   "date": "2026-12-01",
+   "until": "2026-12-16",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "fase": "affidamento",
+   "txt": "arhiv/akti/2026/2026-12-01_determinazione_998-2026_determinazione-a-contrarre-limpegno-di-spesa-e-aff.txt"
+  },
+  {
+   "id": "albo-10120123",
+   "src": "albo",
+   "cat": "prilike",
+   "tipo_sl": "Županova odredba",
+   "tipo_it": "Ordinanza sindacale",
+   "tipologia": "Ordinanze sindacali",
+   "num": "",
+   "it": "Proroga dei termini di cui all’Ordinanza sindacale prot. n. GEN-GEN-2026-0011930/26, adottata ai sensi dell’art. 192, comma 3, del D.Lgs. 3 aprile 2006, n. 152 e ss.mm.ii., per la rimozione e il corretto conferimento di rifiuti abbandonati e per il ripristino dello stato dei luoghi – area sita in San Dorligo della Valle-Dolina, località [OMISSIS...] – particella catastale n. [OMISSIS...] del c.c. di [OMISSIS...]",
+   "sl": "Podaljšanje roka iz Županove odredbe zap. št. GEN-GEN-2026-0011930/26, sprejete v skladu s tretjim odstavkom 192. člena ZU št. 152 z dne 3. 4. 2006 z n. s. d., za odstranitev in ustrezno oddajo nezakonito odloženih odpadkov ter vzpostavitev prejšnjega stanja na območju v občini Dolina, v kraju [...] – katastrska parcela št. [...] katastrske občine [...]",
+   "date": "2026-12-01",
+   "until": "2026-12-16",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
+  },
+  {
+   "id": "albo-10119902",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "995/2026",
+   "it": "Determinazione a contrarre l’impegno di spesa e l’affidamento diretto ai sensi dell’art. 50, c. 1, lett. B), del D.Lgs. n. 36 del 31 marzo 2023 per revisione, manutenzione e riparazione varie degli autoveicoli comunali, alla ditta autofficina g&g snc",
+   "sl": "",
+   "date": "2026-12-01",
+   "until": "2026-12-16",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "fase": "affidamento",
+   "txt": "arhiv/akti/2026/2026-12-01_determinazione_995-2026_determinazione-a-contrarre-limpegno-di-spesa-e-laf.txt"
+  },
+  {
+   "id": "albo-10119772",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "994/2026",
+   "it": "Determinazione a contrarre l’integrazione dell’impegno di spesa per il servizio di gestione dell’illuminazione pubblica tramite adesione alla convenzione stipulata dalle ditte consip s.p.a., e citygreenlight s.r.l..",
+   "sl": "",
+   "date": "2026-12-01",
+   "until": "2026-12-16",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "fase": "affidamento",
+   "txt": "arhiv/akti/2026/2026-12-01_determinazione_994-2026_determinazione-a-contrarre-lintegrazione-dellimpeg.txt"
+  },
+  {
+   "id": "albo-10119601",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "986/2026",
+   "it": "Determinazione a contrarre l’impegno di spesa e l’affidamento diretto ai sensi dell’art. 50, c. 1, lett. B), del D.Lgs. n. 36 del 31 marzo 2023 per restauro cartelli turistici, fornitura e posa in opera di segnaletica stradale e specchi parabolici, alla ditta segnaletika s.r.l.",
+   "sl": "",
+   "date": "2026-12-01",
+   "until": "2026-12-16",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "fase": "affidamento",
+   "txt": "arhiv/akti/2026/2026-12-01_determinazione_986-2026_determinazione-a-contrarre-limpegno-di-spesa-e-laf.txt"
+  },
   {
    "id": "albo-10112262",
    "src": "albo",
@@ -279,6 +386,19 @@
  ],
  "rss": [
   {
+   "id": "rss-177550",
+   "src": "rss",
+   "cat": "eventi",
+   "it": "Attività di socializzazione, ricreazione, laboratori creativi e stimolazione cognitiva nel centro di aggregazione Dolina",
+   "sl": "Dejavnosti druženja, rekreacije, kreativnih delavnic in kognitivne stimulacije v centru druženja Dolina",
+   "date": "2026-12-01",
+   "until": "",
+   "svet": [
+    "a"
+   ],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/novita-85680/notizie-85681/attivita-di-socializzazione-ricreazione-laboratori-creativi-e-stimolazione-cognitiva-nel-centro-di-aggregazione-dolina-177550"
+  },
+  {
    "id": "rss-177285",
    "src": "rss",
    "cat": "avvisi",
@@ -496,17 +616,6 @@
    "until": "",
    "svet": [],
    "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/amministrazione-trasparente-3527/bandi-di-gara-e-contratti-3568/manifestazione-di-interesse-concessione-temporanea-e-occasionale-dellutilizzo-delle-bancarelle-comunali-e-dei-materiali-per-lorganizzazione-e-il-coordinamento-dellarea-degustazione-nellambito-delliniziativa-le-notti-del-vino-171083"
-  },
-  {
-   "id": "rss-170719",
-   "src": "rss",
-   "cat": "prilike",
-   "it": "Bando per la concessione di contributi per l’installazione di sistemi antifurto, antirapina o antintrusione e di videosorveglianza – anno 2025",
-   "sl": "Razpis za dodeljevanje prispevkov za namestitev protivlomnih ali protiropnih naprav in video nadzornih sistemov – leto 2025",
-   "date": "2026-07-06",
-   "until": "",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/novita-85680/avvisi-85683/bando-per-la-concessione-di-contributi-per-linstallazione-di-sistemi-antifurto-antirapina-o-antintrusione-e-di-videosorveglianza-anno-2025-170719"
   },
   {
    "id": "rss-170735",
