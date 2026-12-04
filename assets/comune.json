@@ -1,14 +1,16 @@
 {
  "stato": {
   "albo": {
-   "ok": true,
+   "ok": false,
    "aggiornato": "2026-12-04",
-   "voci": 29
+   "voci": 29,
+   "errore": "<urlopen error timed out>"
   },
   "rss": {
-   "ok": true,
+   "ok": false,
    "aggiornato": "2026-12-04",
-   "voci": 21
+   "voci": 21,
+   "errore": "<urlopen error timed out>"
   },
   "meteo": {
    "ok": true,
