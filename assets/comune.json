@@ -13,9 +13,10 @@
    "errore": "<urlopen error timed out>"
   },
   "meteo": {
-   "ok": true,
+   "ok": false,
    "aggiornato": "2026-12-10",
-   "voci": 0
+   "voci": 0,
+   "errore": "HTTP Error 500: Internal Server Error"
   }
  },
  "meteo": [],
