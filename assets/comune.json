@@ -21,17 +21,17 @@
  "meteo": [
   {
    "level": "yellow",
-   "sl": "Dež",
-   "it": "Pioggia",
-   "onset": "2026-12-18T00:00:00+00:00",
-   "expires": "2026-12-18T22:59:00+00:00"
-  },
-  {
-   "level": "yellow",
    "sl": "Sneg in poledica",
    "it": "Neve e ghiaccio",
    "onset": "2026-12-18T00:00:00+00:00",
-   "expires": "2026-12-18T18:59:00+00:00"
+   "expires": "2026-12-18T17:59:00+00:00"
+  },
+  {
+   "level": "yellow",
+   "sl": "Dež",
+   "it": "Pioggia",
+   "onset": "2026-12-18T09:00:00+00:00",
+   "expires": "2026-12-19T17:59:00+00:00"
   }
  ],
  "albo": [
