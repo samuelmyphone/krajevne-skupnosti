@@ -14,8 +14,8 @@
   },
   "meteo": {
    "ok": true,
-   "aggiornato": "2026-12-17",
-   "voci": 2
+   "aggiornato": "2026-12-18",
+   "voci": 3
   }
  },
  "meteo": [
@@ -32,6 +32,13 @@
    "it": "Pioggia",
    "onset": "2026-12-18T09:00:00+00:00",
    "expires": "2026-12-19T17:59:00+00:00"
+  },
+  {
+   "level": "yellow",
+   "sl": "Sneg in poledica",
+   "it": "Neve e ghiaccio",
+   "onset": "2026-12-19T00:00:00+00:00",
+   "expires": "2026-12-19T05:59:00+00:00"
   }
  ],
  "albo": [
@@ -73,107 +80,6 @@
    "until": "2026-12-19",
    "svet": [],
    "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
-  },
-  {
-   "id": "albo-10122944",
-   "src": "albo",
-   "cat": "avvisi",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "1018/2026",
-   "it": "Rimborso TARI 2026",
-   "sl": "",
-   "date": "2026-12-02",
-   "until": "2026-12-17",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
-  },
-  {
-   "id": "albo-10122895",
-   "src": "albo",
-   "cat": "avvisi",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "1017/2026",
-   "it": "Rimborso TARI 2026",
-   "sl": "",
-   "date": "2026-12-02",
-   "until": "2026-12-17",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
-  },
-  {
-   "id": "albo-10122731",
-   "src": "albo",
-   "cat": "lavori",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "1009/2026",
-   "it": "Determinazione a contrarre l’impegno di spesa ed affidamento diretto ai sensi dell’art. 50, c. 1, lett. B), del D.Lgs. n. 36 del 31 marzo 2023 del servizio di coordinamento della sicurezza in fase esecutiva e della responsabilità dei lavori per le operazioni di recupero e restauro d’un antico abbeveratoio in pietra in località k’luža nel centro storico di Dolina alla ditta studio podgornik s.r.l..",
-   "sl": "",
-   "date": "2026-12-02",
-   "until": "2026-12-17",
-   "svet": [
-    "a"
-   ],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "fase": "affidamento",
-   "txt": "arhiv/akti/2026/2026-12-02_determinazione_1009-2026_determinazione-a-contrarre-limpegno-di-spesa-ed-af.txt"
-  },
-  {
-   "id": "albo-10122729",
-   "src": "albo",
-   "cat": "lavori",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "1008/2026",
-   "it": "Determinazione a contrarre l’impegno di spesa ed affidamento diretto ai sensi dell’art. 50, c. 1, lett. B), del D.Lgs. n. 36 del 31 marzo 2023 della fornitura di asfalto a freddo ad alte prestazioni alla ditta geatti arnaldo s.r.l..",
-   "sl": "",
-   "date": "2026-12-02",
-   "until": "2026-12-17",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "fase": "affidamento",
-   "txt": "arhiv/akti/2026/2026-12-02_determinazione_1008-2026_determinazione-a-contrarre-limpegno-di-spesa-ed-af.txt"
-  },
-  {
-   "id": "albo-10122535",
-   "src": "albo",
-   "cat": "lavori",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "1007/2026",
-   "it": "Determinazione a contrarre l’impegno di spesa ed affidamento diretto ai sensi dell’art. 50, c. 1, lett. B), del D.Lgs. n. 36 del 31 marzo 2023 di interventi di manutenzione del verde pubblico alla ditta trieste verde group s.r.l..",
-   "sl": "",
-   "date": "2026-12-02",
-   "until": "2026-12-17",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "fase": "affidamento",
-   "txt": "arhiv/akti/2026/2026-12-02_determinazione_1007-2026_determinazione-a-contrarre-limpegno-di-spesa-ed-af.txt"
-  },
-  {
-   "id": "albo-10122533",
-   "src": "albo",
-   "cat": "bp",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "1006/2026",
-   "it": "Determinazione a contrarre l’impegno di spesa ed affidamento diretto ai sensi dell’art. 50, c. 1, lett. B), del D.Lgs. n. 36 del 31 marzo 2023 della fornitura di n. 3 fontanelle in pietra per altrettanti progetti approvati del bilancio partecipativo 2025 alla ditta zidarič marmi s.n.c..",
-   "sl": "",
-   "date": "2026-12-02",
-   "until": "2026-12-17",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "fase": "affidamento",
-   "pdf": "arhiv/akti/2026/2026-12-02_determinazione_1006-2026_determinazione-a-contrarre-limpegno-di-spesa-ed-af.pdf",
-   "txt": "arhiv/akti/2026/2026-12-02_determinazione_1006-2026_determinazione-a-contrarre-limpegno-di-spesa-ed-af.txt"
   },
   {
    "id": "albo-10067196",
