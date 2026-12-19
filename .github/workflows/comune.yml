@@ -5,6 +5,7 @@ on:
     - cron: '17 */3 * * *'   # ogni 3 ore / vsake 3 ure
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - 'scripts/comune_sync.py'
       - '.github/workflows/comune.yml'
@@ -29,6 +30,9 @@ jobs:
       - name: Leggi notizie e albo del Comune
         id: sync
         continue-on-error: true
+        env:
+          # proxy in Europa (funzione Supabase supabase/functions/comune-proxy): il portale della Regione blocca gli USA
+          COMUNE_PROXY: https://ankbaizssmfjbtbeokdd.supabase.co/functions/v1/comune-proxy
         run: python3 scripts/comune_sync.py
       - name: Pubblica se ci sono novità
         run: |

@@ -4,7 +4,7 @@
 Scrive assets/comune.json. Se una fonte non risponde o cambia forma, mantiene i dati precedenti
 di quella fonte e termina con codice 1, così GitHub segnala l'errore via email.
 """
-import json, re, sys, html, os, datetime, unicodedata, urllib.request
+import json, re, sys, html, os, datetime, unicodedata, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 
 OUT = os.path.join(os.path.dirname(__file__), '..', 'assets', 'comune.json')
@@ -84,10 +84,28 @@ def frase(s):
     return t[:1].upper() + t[1:]
 
 
-def fetch(url, data=None, timeout=90):
-    req = urllib.request.Request(url, data=data, headers=dict(UA, **({'Content-Type': 'application/json'} if data else {})))
+# Dal 4/12/2026 il portale della Regione FVG non risponde ai server fuori dall'Europa (GitHub Actions è negli USA):
+# se COMUNE_PROXY è impostato, le richieste verso Regione/Comune passano dalla funzione Supabase "comune-proxy"
+# eseguita a Francoforte (header x-region). Se il proxy non risponde si riprova in diretta.
+PROXY = os.environ.get('COMUNE_PROXY', '').strip()
+PROXY_HOSTS = ('backoffice2-comuni.regione.fvg.it', 'www.comune.san-dorligo-della-valle.ts.it')
+
+
+def _get(url, data, timeout, extra=None):
+    h = dict(UA, **({'Content-Type': 'application/json'} if data else {}), **(extra or {}))
+    req = urllib.request.Request(url, data=data, headers=h)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
+
+
+def fetch(url, data=None, timeout=90):
+    if PROXY and urllib.parse.urlsplit(url).hostname in PROXY_HOSTS:
+        try:
+            return _get(PROXY + '?url=' + urllib.parse.quote(url, safe=''), data, timeout, {'x-region': 'eu-central-1'})
+        except Exception as e:
+            print(f'AVVISO: proxy non riuscito per {url}: {e}; provo in diretta', file=sys.stderr)
+            timeout = min(timeout, 30)
+    return _get(url, data, timeout)
 
 
 # --- albo pretorio -------------------------------------------------------------------------
