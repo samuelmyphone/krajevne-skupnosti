@@ -5,6 +5,7 @@ on:
     - cron: '17 */3 * * *'   # ogni 3 ore / vsake 3 ure
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - 'scripts/comune_sync.py'
       - '.github/workflows/comune.yml'
