@@ -14,11 +14,18 @@
   },
   "meteo": {
    "ok": true,
-   "aggiornato": "2026-12-18",
-   "voci": 2
+   "aggiornato": "2026-12-19",
+   "voci": 3
   }
  },
  "meteo": [
+  {
+   "level": "orange",
+   "sl": "Dež",
+   "it": "Pioggia",
+   "onset": "2026-12-20T00:00:00+00:00",
+   "expires": "2026-12-20T22:59:00+00:00"
+  },
   {
    "level": "yellow",
    "sl": "Dež",
@@ -35,30 +42,6 @@
   }
  ],
  "albo": [
-  {
-   "id": "albo-10129069",
-   "src": "albo",
-   "cat": "viabilita",
-   "tipo_sl": "Odredba",
-   "tipo_it": "Ordinanza",
-   "tipologia": "Ordinanze dirigenziali",
-   "num": "88/2026",
-   "it": "Limitazione della circolazione veicolare nella frazione di Bagnoli della Rosandra – Boljunec. Sospensione efficacia ordinanza comunale n. 18 dd. 31/03/2025.",
-   "sl": "Omejitev prometa v Boljuncu. Prekinitev učinkovanja občinske odredbe št. 18 z dne 31. 3. 2025.",
-   "date": "2026-12-04",
-   "until": "2026-12-18",
-   "svet": [
-    "b"
-   ],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "sint": {
-    "h_it": "Bagnoli della Rosandra: limitazioni alla circolazione",
-    "h_sl": "Boljunec: omejitev prometa",
-    "m_it": "",
-    "m_sl": ""
-   },
-   "txt": "arhiv/akti/2026/2026-12-04_ordinanza_88-2026_limitazione-della-circolazione-veicolare-nella-fra.txt"
-  },
   {
    "id": "albo-10128669",
    "src": "albo",
