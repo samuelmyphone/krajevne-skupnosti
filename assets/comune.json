@@ -13,7 +13,7 @@
   "meteo": {
    "ok": true,
    "aggiornato": "2026-12-19",
-   "voci": 3
+   "voci": 4
   }
  },
  "meteo": [
@@ -22,21 +22,28 @@
    "sl": "Dež",
    "it": "Pioggia",
    "onset": "2026-12-20T00:00:00+00:00",
-   "expires": "2026-12-20T22:59:00+00:00"
+   "expires": "2026-12-20T23:59:00+00:00"
+  },
+  {
+   "level": "orange",
+   "sl": "Nevihte",
+   "it": "Temporali",
+   "onset": "2026-12-20T00:00:00+00:00",
+   "expires": "2026-12-20T23:59:00+00:00"
   },
   {
    "level": "yellow",
    "sl": "Dež",
    "it": "Pioggia",
-   "onset": "2026-12-18T10:00:00+00:00",
+   "onset": "2026-12-19T09:00:00+00:00",
    "expires": "2026-12-19T23:59:00+00:00"
   },
   {
    "level": "yellow",
-   "sl": "Sneg in poledica",
-   "it": "Neve e ghiaccio",
-   "onset": "2026-12-19T00:00:00+00:00",
-   "expires": "2026-12-19T11:59:00+00:00"
+   "sl": "Veter",
+   "it": "Vento",
+   "onset": "2026-12-20T00:00:00+00:00",
+   "expires": "2026-12-20T18:59:00+00:00"
   }
  ],
  "albo": [
