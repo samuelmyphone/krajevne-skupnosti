@@ -1,0 +1,24 @@
+name: diag-proxy
+on:
+  push:
+    branches: [diag-proxy]
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://backoffice2-comuni.regione.fvg.it/feed/032004/it/ https://www.comune.san-dorligo-della-valle.ts.it/; do
+            id=$(curl -s -H 'Accept: application/json' "https://check-host.net/check-http?host=$u&max_nodes=40" | python3 -c 'import sys,json;print(json.load(sys.stdin)["request_id"])')
+            sleep 25
+            echo "== $u"
+            curl -s -H 'Accept: application/json' "https://check-host.net/check-result/$id" > r.json
+            curl -s -H 'Accept: application/json' "https://check-host.net/nodes/hosts" > n.json
+            python3 - <<'PY'
+          import json
+          r=json.load(open('r.json')); n=json.load(open('n.json'))['nodes']
+          for k,v in sorted(r.items(), key=lambda x: n.get(x[0],{}).get('location',['?'])[1]):
+              loc=n.get(k,{}).get('location',['?','?','?'])
+              res = 'pending' if v is None else (v[0][2] if v and v[0] and len(v[0])>2 else (v[0][1] if v and v[0] else v))
+              print(loc[0], loc[1], loc[2] if len(loc)>2 else '', '->', res)
+          PY
+          done
