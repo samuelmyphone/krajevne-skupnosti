@@ -3,7 +3,7 @@
   "albo": {
    "ok": true,
    "aggiornato": "2026-12-22",
-   "voci": 13
+   "voci": 14
   },
   "rss": {
    "ok": true,
@@ -18,6 +18,21 @@
  },
  "meteo": [],
  "albo": [
+  {
+   "id": "albo-10165564",
+   "src": "albo",
+   "cat": "avvisi",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "1129/2026",
+   "it": "Rimborso TARI 2026",
+   "sl": "",
+   "date": "2026-12-22",
+   "until": "2027-01-06",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
+  },
   {
    "id": "albo-10164427",
    "src": "albo",
