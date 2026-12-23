@@ -3,7 +3,7 @@
   "albo": {
    "ok": true,
    "aggiornato": "2026-12-23",
-   "voci": 14
+   "voci": 19
   },
   "rss": {
    "ok": true,
@@ -18,6 +18,99 @@
  },
  "meteo": [],
  "albo": [
+  {
+   "id": "albo-10170379",
+   "src": "albo",
+   "cat": "avvisi",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "1134/2026",
+   "it": "Integrazione dell’impegno di spesa per la fornitura di energia elettrica",
+   "sl": "",
+   "date": "2026-12-23",
+   "until": "2027-01-07",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
+  },
+  {
+   "id": "albo-10170343",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "1133/2026",
+   "it": "Lavori di riqualificazione del centro storico della frazione di San Giuseppe della Chiusa/Ricmanje. Impegno di spesa.",
+   "sl": "",
+   "date": "2026-12-23",
+   "until": "2027-01-07",
+   "svet": [
+    "d"
+   ],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "txt": "arhiv/akti/2026/2026-12-23_determinazione_1133-2026_lavori-di-riqualificazione-del-centro-storico-dell.txt"
+  },
+  {
+   "id": "albo-10170121",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "1132/2026",
+   "it": "Lavori di riqualificazione del centro della frazione di Log. impegno di spesa e approvazione cronoprogramma finanziario.",
+   "sl": "",
+   "date": "2026-12-23",
+   "until": "2027-01-07",
+   "svet": [
+    "d"
+   ],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "txt": "arhiv/akti/2026/2026-12-23_determinazione_1132-2026_lavori-di-riqualificazione-del-centro-della-frazio.txt"
+  },
+  {
+   "id": "albo-10170099",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "1131/2026",
+   "it": "Lavori di sistemazione e manutenzione straordinaria del corso d’acqua rio Dolina. Impegno di spesa e approvazione cronoprogramma finanziario.",
+   "sl": "",
+   "date": "2026-12-23",
+   "until": "2027-01-07",
+   "svet": [
+    "a"
+   ],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "txt": "arhiv/akti/2026/2026-12-23_determinazione_1131-2026_lavori-di-sistemazione-e-manutenzione-straordinari.txt"
+  },
+  {
+   "id": "albo-10169791",
+   "src": "albo",
+   "cat": "viabilita",
+   "tipo_sl": "Odredba",
+   "tipo_it": "Ordinanza",
+   "tipologia": "Ordinanze dirigenziali",
+   "num": "91/2026",
+   "it": "Ordinanza temporanea in linea di viabilita’ – limitazioni alla circolazione sulla piazza principale “gorica” di Bagnoli della Rosandra - Boljunec in occasione del tradizionale evento denominato “lučanje”.",
+   "sl": "Začasna prometna ureditev – omejitev prometa na »gorici« v Boljuncu ob priliki običajnega »lučanja«.",
+   "date": "2026-12-23",
+   "until": "2027-01-06",
+   "svet": [
+    "b"
+   ],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "sint": {
+    "h_it": "Bagnoli della Rosandra: limitazioni alla circolazione",
+    "h_sl": "Boljunec: omejitev prometa",
+    "m_it": "",
+    "m_sl": ""
+   },
+   "txt": "arhiv/akti/2026/2026-12-23_ordinanza_91-2026_ordinanza-temporanea-in-linea-di-viabilita-limitaz.txt"
+  },
   {
    "id": "albo-10165564",
    "src": "albo",
