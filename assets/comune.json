@@ -2,17 +2,17 @@
  "stato": {
   "albo": {
    "ok": true,
-   "aggiornato": "2026-12-24",
-   "voci": 19
+   "aggiornato": "2026-12-25",
+   "voci": 18
   },
   "rss": {
    "ok": true,
-   "aggiornato": "2026-12-24",
+   "aggiornato": "2026-12-25",
    "voci": 20
   },
   "meteo": {
    "ok": true,
-   "aggiornato": "2026-12-24",
+   "aggiornato": "2026-12-25",
    "voci": 0
   }
  },
@@ -321,30 +321,6 @@
    "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
    "fase": "affidamento",
    "txt": "arhiv/akti/2026/2026-12-15_determinazione_1045-2026_determinazione-a-contrarre-limpegno-di-spesa-ed-af.txt"
-  },
-  {
-   "id": "albo-10136757",
-   "src": "albo",
-   "cat": "viabilita",
-   "tipo_sl": "Odredba",
-   "tipo_it": "Ordinanza",
-   "tipologia": "Ordinanze dirigenziali",
-   "num": "89/2026",
-   "it": "Ordinanza temporanea in linea di viabilita’ - limitazioni alla circolazione veicolare su un tratto della strada comunale per Bagnoli Superiore – Gornji konec per lavori di manutenzione alle opere idraulico-forestali del torrente rosandra.",
-   "sl": "Odredba o začasni prometni ureditvi - omejitev prometa na odseku občinske ceste, ki pelje v Gornji konec zaradi vzdrževalnih del na vodnih in gozdarskih objektih reke glinščice.",
-   "date": "2026-12-10",
-   "until": "2026-12-24",
-   "svet": [
-    "b"
-   ],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "sint": {
-    "h_it": "Bagnoli Superiore: limitazioni alla circolazione",
-    "h_sl": "Gornji konec: omejitev prometa",
-    "m_it": "Bagnoli Superiore – Gornji konec per lavori di manutenzione alle opere idraulico-forestali del torrente rosandra",
-    "m_sl": "Zaradi vzdrževalnih del na vodnih in gozdarskih objektih reke glinščice"
-   },
-   "txt": "arhiv/akti/2026/2026-12-10_ordinanza_89-2026_ordinanza-temporanea-in-linea-di-viabilita-limitaz.txt"
   },
   {
    "id": "albo-10067196",
