@@ -13,18 +13,10 @@
   "meteo": {
    "ok": true,
    "aggiornato": "2026-12-26",
-   "voci": 1
+   "voci": 0
   }
  },
- "meteo": [
-  {
-   "level": "yellow",
-   "sl": "Megla",
-   "it": "Nebbia",
-   "onset": "2026-12-25T18:00:00+00:00",
-   "expires": "2026-12-27T09:59:00+00:00"
-  }
- ],
+ "meteo": [],
  "albo": [
   {
    "id": "albo-10170379",
