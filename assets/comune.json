@@ -2,22 +2,41 @@
  "stato": {
   "albo": {
    "ok": true,
-   "aggiornato": "2026-12-26",
-   "voci": 18
+   "aggiornato": "2026-12-27",
+   "voci": 19
   },
   "rss": {
    "ok": true,
-   "aggiornato": "2026-12-26",
+   "aggiornato": "2026-12-27",
    "voci": 20
   },
   "meteo": {
    "ok": true,
-   "aggiornato": "2026-12-26",
+   "aggiornato": "2026-12-27",
    "voci": 0
   }
  },
  "meteo": [],
  "albo": [
+  {
+   "id": "albo-10167877",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Sklep odbora",
+   "tipo_it": "Delibera di Giunta",
+   "tipologia": "Deliberazioni giuntali",
+   "num": "146/2026",
+   "it": "Lavori di sistemazione e manutenzione straordinaria del corso d’acqua rio Dolina - approvazione del progetto esecutivo.",
+   "sl": "Dela za ureditev in izredno vzdrževanje vodotoka potoka Dolina - sprejem izvedbenega projekta.",
+   "date": "2026-12-27",
+   "until": "2027-01-10",
+   "svet": [
+    "a"
+   ],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "fase": "progetto",
+   "txt": "arhiv/akti/2026/2026-12-27_delibera-di-giunta_146-2026_lavori-di-sistemazione-e-manutenzione-straordinari.txt"
+  },
   {
    "id": "albo-10170379",
    "src": "albo",
