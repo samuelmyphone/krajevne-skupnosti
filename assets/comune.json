@@ -8,7 +8,7 @@
   "rss": {
    "ok": true,
    "aggiornato": "2026-12-29",
-   "voci": 20
+   "voci": 19
   },
   "meteo": {
    "ok": true,
@@ -359,6 +359,17 @@
  ],
  "rss": [
   {
+   "id": "rss-178802",
+   "src": "rss",
+   "cat": "avvisi",
+   "it": "CARSO GRAND TOUR",
+   "sl": "CARSO GRAND TOUR",
+   "date": "2026-12-29",
+   "until": "",
+   "svet": [],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/novita-85680/notizie-85681/carso-grand-tour-178802"
+  },
+  {
    "id": "rss-178765",
    "src": "rss",
    "cat": "avvisi",
@@ -565,30 +576,6 @@
    "until": "",
    "svet": [],
    "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/novita-85680/comunicati-85682/incontro-conoscitivo-con-il-nuovo-comandante-provinciale-dei-vigili-del-fuoco-173232"
-  },
-  {
-   "id": "rss-173163",
-   "src": "rss",
-   "cat": "avvisi",
-   "it": "Avviso pubblico finalizzato all'individuazione di operatori economici da invitare alla successiva procedura di affidamento del servizio di gestione operativa, assistenza tecnica,accoglienza e presidio delle condizioni di sicurezza del teatro comunale \"France Prešeren\" di Bagnoli d. Rosandra-Boljunec",
-   "sl": "Avviso pubblico finalizzato all'individuazione di operatori economici da invitare alla successiva procedura di affidamento del servizio di gestione operativa, assistenza tecnica,accoglienza e presidio delle condizioni di sicurezza del teatro comunale \"France Prešeren\" di Bagnoli d. Rosandra-Boljunec",
-   "date": "2026-09-09",
-   "until": "",
-   "svet": [
-    "b"
-   ],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/amministrazione-trasparente-3527/bandi-di-gara-e-contratti-3568/avviso-pubblico-finalizzato-allindividuazione-di-operatori-economici-da-invitare-alla-successiva-procedura-di-affidamento-del-servizio-di-gestione-operativa-assistenza-tecnicaaccoglienza-e-presidio-delle-condizioni-di-sicurezza-del-teatro-comunale-france-preseren-di-bagnoli-d-rosandra-boljunec-173163"
-  },
-  {
-   "id": "rss-172429",
-   "src": "rss",
-   "cat": "prilike",
-   "it": "Avviso pubblico di manifestazione d'interesse per l’affidamento dell'attuazione di azioni di valorizzazione dell’Amministrazione di sostegno",
-   "sl": "Javni razpis za prijavo interesa za izvajanje ukrepov za okrepitev institucije podpornega upravljanja",
-   "date": "2026-08-19",
-   "until": "",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/novita-85680/avvisi-85683/avviso-pubblico-di-manifestazione-dinteresse-per-laffidamento-dellattuazione-di-azioni-di-valorizzazione-dellamministrazione-di-sostegno-172429"
   }
  ]
 }
