@@ -3,7 +3,7 @@
   "albo": {
    "ok": true,
    "aggiornato": "2026-12-30",
-   "voci": 19
+   "voci": 20
   },
   "rss": {
    "ok": true,
@@ -13,11 +13,44 @@
   "meteo": {
    "ok": true,
    "aggiornato": "2026-12-30",
-   "voci": 0
+   "voci": 1
   }
  },
- "meteo": [],
+ "meteo": [
+  {
+   "level": "yellow",
+   "sl": "Dež",
+   "it": "Pioggia",
+   "onset": "2026-12-31T06:00:00+00:00",
+   "expires": "2026-12-31T11:59:00+00:00"
+  }
+ ],
  "albo": [
+  {
+   "id": "albo-10182109",
+   "src": "albo",
+   "cat": "viabilita",
+   "tipo_sl": "Odredba",
+   "tipo_it": "Ordinanza",
+   "tipologia": "Ordinanze dirigenziali",
+   "num": "92/2026",
+   "it": "Ordinanza temporanea in linea di viabilita’ - limitazione della circolazione su di un tratto della strada comunale “per san giuseppe” nei pressi della località di San Giuseppe della Chiusa – Ricmanje tra il parcheggio presso il cimitero e l’intersezione con la sr ts11 “di prebenico” il giorno 03/01/2027 per lavori di taglio e potatura degli alberi.",
+   "sl": "Začasna prometna ureditev - omejitev prometa na odseku občinske ceste »za Ricmanje« v bližini naselja Ricmanje, odsek med parkiriščem pri pokopališču in križiščem z deželno cesto sr ts11 »za Prebeneg« dne 3. 1. 2027 zaradi sekanja in obrezovanja dreves.",
+   "date": "2026-12-30",
+   "until": "2027-01-13",
+   "svet": [
+    "d",
+    "f"
+   ],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "sint": {
+    "h_it": "San Giuseppe della Chiusa: limitazioni alla circolazione",
+    "h_sl": "Ricmanje: omejitev prometa",
+    "m_it": "San giuseppe” nei pressi della località di San Giuseppe della Chiusa – Ricmanje tra il parcheggio presso il cimitero e l'intersezione con la sr ts11 “di prebenico” il giorno 03/01/2027 per lavori di taglio e potatura degli alberi",
+    "m_sl": "Zaradi sekanja in obrezovanja dreves"
+   },
+   "txt": "arhiv/akti/2026/2026-12-30_ordinanza_92-2026_ordinanza-temporanea-in-linea-di-viabilita-limitaz.txt"
+  },
   {
    "id": "albo-10167877",
    "src": "albo",
