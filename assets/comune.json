@@ -3,7 +3,7 @@
   "albo": {
    "ok": true,
    "aggiornato": "2026-12-30",
-   "voci": 20
+   "voci": 18
   },
   "rss": {
    "ok": true,
@@ -340,39 +340,6 @@
    "until": "2026-12-31",
    "svet": [],
    "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
-  },
-  {
-   "id": "albo-10146247",
-   "src": "albo",
-   "cat": "lavori",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "1046/2026",
-   "it": "Lavori di manutenzione straordinaria ed adeguamento funzionale del campo di calcio in erba sintetica presso l’impianto sportivo del centro sportivo comunale silvano klabjan. Impegno di spesa e approvazione cronoprogramma finanziario.",
-   "sl": "",
-   "date": "2026-12-15",
-   "until": "2026-12-30",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "txt": "arhiv/akti/2026/2026-12-15_determinazione_1046-2026_lavori-di-manutenzione-straordinaria-ed-adeguament.txt"
-  },
-  {
-   "id": "albo-10146159",
-   "src": "albo",
-   "cat": "lavori",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "1045/2026",
-   "it": "Determinazione a contrarre l’impegno di spesa ed affidamento diretto ai sensi dell’art. 50, c. 1, lett. B), del D.Lgs. n. 36 del 31 marzo 2023 degli allacci alla rete idrica di fontanelle pubbliche nuove ed esistenti da ripristinare alla ditta acegasapsamga s.p.a.",
-   "sl": "",
-   "date": "2026-12-15",
-   "until": "2026-12-30",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "fase": "affidamento",
-   "txt": "arhiv/akti/2026/2026-12-15_determinazione_1045-2026_determinazione-a-contrarre-limpegno-di-spesa-ed-af.txt"
   },
   {
    "id": "albo-10067196",
