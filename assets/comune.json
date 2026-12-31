@@ -3,7 +3,7 @@
   "albo": {
    "ok": true,
    "aggiornato": "2026-12-31",
-   "voci": 19
+   "voci": 18
   },
   "rss": {
    "ok": true,
@@ -13,7 +13,7 @@
   "meteo": {
    "ok": true,
    "aggiornato": "2026-12-31",
-   "voci": 1
+   "voci": 2
   }
  },
  "meteo": [
@@ -23,6 +23,13 @@
    "it": "Vento",
    "onset": "2027-01-01T15:00:00+00:00",
    "expires": "2027-01-02T05:59:00+00:00"
+  },
+  {
+   "level": "yellow",
+   "sl": "Dež",
+   "it": "Pioggia",
+   "onset": "2027-01-02T18:00:00+00:00",
+   "expires": "2027-01-02T22:59:00+00:00"
   }
  ],
  "albo": [
@@ -344,21 +351,6 @@
    "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
    "fase": "affidamento",
    "txt": "arhiv/akti/2026/2026-12-17_determinazione_1081-2026_determinazione-n-999-del-27-novembre-2026-per-laff.txt"
-  },
-  {
-   "id": "albo-10149889",
-   "src": "albo",
-   "cat": "avvisi",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "1073/2026",
-   "it": "Bonus sociale rifiuti competenza anno 2025.",
-   "sl": "",
-   "date": "2026-12-16",
-   "until": "2026-12-31",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
   },
   {
    "id": "albo-10067196",
