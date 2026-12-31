@@ -1,0 +1,559 @@
+               COMUNE DI S. DORLIGO DELLA VALLE – OBČINA DOLINA
+                                                  (TRIESTE – TRST)
+
+
+
+
+Determinazione nr. 1141 dd. 28.12.2026
+
+    AREA LAVORI PUBBLICI, AMBIENTE E CULTURA - ODDELEK ZA
+               INVESTICIJE, OKOLJE IN KULTURO
+OGGETTO: LAVORI DI SISTEMAZIONE E MANUTENZIONE STRAORDINARIA DEL CORSO
+         D’ACQUA RIO DOLINA.
+             DECISIONE A CONTRARRE: AFFIDAMENTO DEI LAVORI MEDIANTE PROCEDURA
+             NEGOZIATA CON RICHIESTA DI OFFERTA (R.D.O.) SUL PORTALE eAppaltiFVG.
+CUP: C78H24000490002
+CUI: 80009970320202400001
+CIG: BE7E15EE68
+                                   IL RESPONSABILE DEL SERVIZIO
+               Premesso che con decreto n. 3039/AMB del 12.10.2017 del Direttore del Servizio difesa
+del suolo dell’Area tutela geologico-idrica-ambientale della Direzione centrale ambiente ed energia
+della Regione Autonoma Friuli Venezia Giulia è stata impegnata la spesa di 8.247,20 euro al fine
+del trasferimento dei fondi al Comune di San Dorligo della Valle - Dolina per la progettazione
+relativa alla “Manutenzione straordinaria del rio Dolina”, per la finalità di cui all’articolo 15 della
+legge regionale 29 aprile 2015, n. 11;
+               Preso atto che con determinazione n. 552/D di data 06.12.2017, a seguito di
+pubblicazione di un avviso pubblico relativo all’indagine esplorativa e conoscitiva finalizzata
+all'individuazione di operatori economici qualificati da consultare presenti sul mercato, è stato
+affidato l’incarico dei servizi attinenti l’ingegneria e l’architettura relativi all’opera pubblica di
+sistemazione e manutenzione straordinaria del corso d’acqua rio Dolina allo Studio Cappella s.r.l. di
+Gorizia, che ha previsto la redazione del progetto di fattibilità tecnica ed economica, la redazione
+del progetto esecutivo ed il coordinamento per la sicurezza in fase di progettazione;
+               Vista la deliberazione giuntale n. 73/g di data 04.06.2018 di approvazione dello studio
+di fattibilità tecnica ed economica dei lavori di sistemazione e manutenzione straordinaria del corso
+d’acqua rio Dolina, redatto dallo Studio Cappella s.r.l. di Gorizia e datato 14 maggio 2018, con il
+seguente quadro economico:
+            A) LAVORI DA APPALTARE
+            A.1 Lavori a base d’asta                       102.175,34 EUR
+            A.2 Attuazione piani Sicurezza (D.Lgs. 81/2008) 3.650,00 euro
+            TOTALE A)                                      105.825,34 euro
+
+            B) SOMME A DISPOSIZIONE
+            B.1 I.V.A. 22% su A)                                     23.281,57 euro
+            B.2 Spese tecniche (4% e IVA 22% incl.)                  21.000,00 euro
+            B.3 Rilievi, accertamenti e indagini                      5.290,00 euro
+            B.4 Acquisizione aree, espropri e occupazioni             3.000,00 euro
+            B.5 Imprevisti                                            6.603,09 euro
+
+          Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28.12.2026
+           TOTALE B)                                              59.174,66 euro
+           TOTALE COMPLESSIVO A) + B)                           165.000,00 euro
+           Considerato che lo Studio Cappella s.r.l. di Gorizia in data 22.02.2019 ha redatto il
+progetto definitivo – esecutivo con il seguente quadro economico:
+           A) LAVORI DA APPALTARE
+           A.1 Lavori a base d’asta                        98.278,86 euro
+           A.2 Attuazione piani Sicurezza (D.Lgs. 81/2008) 5.051,49 euro
+           TOTALE A)                                      103.330,35 euro
+
+           B) SOMME A DISPOSIZIONE
+           B.1 I.V.A. 22% su A)                            22.732,68 euro
+           B.2 Spese tecniche (4% e IVA 22% incl.)         21.000,00 euro
+           B.3 Rilievi, accertamenti e indagini              1.500,00 euro
+           B.4 Sorveglianza archeologica                     2.500,00 euro
+           B.5 Acquisizione aree, espropri e occupazioni     3.000,00 euro
+           B.6 Imprevisti                                    5.936,97 euro
+           TOTALE B)                                       56.669,65 euro
+           TOTALE COMPLESSIVO A) + B)                    160.000,00 euro
+           Tenuto conto che:
+            - con deliberazione n. 783 di data 24.05.2024 la Giunta regionale ha approvato
+il Programma annuale per l’esercizio 2024 degli interventi di manutenzione straordinaria
+sui corsi d’acqua e delle opere idrauliche della rete idrografica regionale, nel quale è stato
+inserito anche un trasferimento di fondi pari a 220.000,00 euro a favore del Comune di
+San Dorligo della Valle – Dolina per l’intervento relativo ai lavori di sistemazione e
+manutenzione straordinaria del corso d'acqua rio Dolina;
+            - con decreto n. 33805/GRFVG di data 12.07.2024 del Direttore del Servizio
+difesa del suolo della Direzione centrale difesa dell’ambiente, energia e sviluppo sostenibile
+della Regione Autonoma Friuli Venezia Giulia è stato disposto il trasferimento dei fondi pari
+a 220.000,00 euro al Comune di San Dorligo della Valle – Dolina per l’intervento
+denominato “Lavori di sistemazione e manutenzione straordinaria del corso d'acqua rio
+Dolina”;
+              Vista la deliberazione consiliare n. 18 di data 10.07.2024 di approvazione
+dell’aggiornamento n. 1 al programma triennale dei lavori pubblici per gli anni 2024/2025/2026 e
+l’elenco annuale dei lavori dell’anno 2024, con il quale è stata inclusa l’opera relativa ai lavori di
+sistemazione e manutenzione straordinaria del corso d'acqua rio Dolina per l’importo complessivo
+di 220.000,00 euro;
+              Tenuto conto che a seguito del trasferimento dei fondi pari a 220.000,00 euro al
+Comune di San Dorligo della Valle – Dolina si è reso necessario adeguare i prezzi all’anno 2024,
+rielaborare gli elaborati per la ripresentazione dell’istanza di autorizzazione paesaggistica ed
+adeguare le fasi progettuali alla sopraggiunta nuova normativa regolante i contratti pubblici di cui
+al D.Lgs. 31 marzo 2023 n. 36;
+              Vista la determinazione n. 707 di data 02.09.2024 con la quale è stato dato atto della
+necessità di rielaborare - a seguito del trasferimento dei fondi pari a 220.000,00 euro - il progetto
+di fattibilità tecnica ed economica ed il progetto esecutivo per l’intervento denominato “Lavori di
+sistemazione e manutenzione straordinaria del corso d'acqua rio Dolina”, adeguando i prezzi
+all’anno 2024 ed adeguando le fasi progettuali alla sopraggiunta nuova normativa regolante i
+contratti pubblici di cui al D.Lgs. 31 marzo 2023 n. 36;
+              Preso atto che in data 16.09.2024 lo Studio Cappella s.r.l. di Gorizia ha redatto il
+progetto di fattibilità tecnica ed economica aggiornato dei lavori di sistemazione e manutenzione
+straordinaria del corso d’acqua rio Dolina;
+
+          Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28.12.2026
+              Vista la deliberazione giuntale n. 93 di data 10.10.2024 di approvazione del progetto di
+fattibilità tecnica ed economica aggiornato dei lavori di sistemazione e manutenzione straordinaria
+del corso d’acqua rio Dolina, redatto dallo Studio Cappella s.r.l. di Gorizia, con il seguente quadro
+economico:
+A) LAVORI IN APPALTO                                                                in euro
+A.1 Lavori a base d’asta                                                    145.763,89
+A.2 Attuazione Piani della Sicurezza (D.lgs. 81/08)                           5.239,95
+    Sommano per lavori (TOTALE A)                                                        151.003,84
+    SOMME A DISPOSIZIONE
+B                                                                                   in euro
+    DELL'AMMINISTRAZIONE
+B.1 I.V.A. 22% su A)                                                         33.220,84
+B.2 Spese tecniche                                                           22.650,58
+B.3 Fondo ex art. 45 D.Lgs. 36/2023                                           3.020,08
+B.4 Rilievi accertamenti indagini                                             1.500,00
+B.5 Sorveglianza archeologica                                                 2.500,00
+B.6 Espropri e occupazioni                                                    3.000,00
+B.7 Imprevisti                                                                3.104,66
+    Totale somme a disposizione (TOTALE B)                                                68.996,16
+    TOTALE COMPLESSIVO A) + B)                                                           220.000,00
+             Preso atto che l’aggiornamento del progetto di fattibilità tecnica ed economica è stato
+trasmesso all’Ente di decentramento regionale di Trieste per l’espressione di un parere, in quanto
+ente gestore della strada S.R. TS n. 12, che nel tratto interessato dal progetto si sviluppa con
+andamento pressoché parallelo e in prossimità del corso del rio;
+             Tenuto conto del parere preliminare espresso dall’Ente di decentramento regionale di
+Trieste prot.n. EDR-TRIESTE/2025/0007195 del 12.11.2025;
+             Considerato che il progetto prevedeva il mero smontaggio e successivo rimontaggio
+delle barriere stradali esistenti, le prescrizioni impartite dall’Ente di decentramento regionale di
+Trieste richiedono un aggiornamento dello stesso, prevendendo la sostituzione integrale della
+barriera stradale;
+             Rilevato che il progettista ha considerato possibile demolire l'intera barriera stradale e
+ricostruirne solo una parte, visto che il tratto centrale non necessita di barriere stradali per la sua
+conformazione;
+             Ritenuto pertanto necessario aggiornare il progetto di fattibilità tecnica ed economica
+in conformità alle scelte sopra illustrate, al fine di contenere i costi entro le risorse economiche
+disponibili, garantire la sicurezza dei manufatti e delle proprietà limitrofe e semplificare
+l’esecuzione dei lavori, assicurando al contempo la funzionalità complessiva dell’intervento previsto
+sul corso d’acqua rio Dolina, apportando le seguenti modifiche condivise con i tecnici dell’Ente di
+decentramento regionale di Trieste:
+             − stralcio della predisposizione della pista ciclo-pedonale dal progetto, comprensiva
+della relativa massicciata e della staccionata lungo il rio in quanto si è appurato che non è possibile
+garantire uno sbocco alla pista a monte;
+             − eliminazione completa della barriera stradale esistente durante l’esecuzione dei
+lavori;
+             − installazione di nuove barriere stradali esclusivamente nei tratti terminali, per una
+lunghezza complessiva di circa 100 metri, a protezione del manufatto in calcestruzzo armato (a
+monte) e della proprietà privata (a valle);
+             − adeguamento delle modalità esecutive dei lavori alle prescrizioni di sicurezza e
+certificazione finale delle opere, secondo quanto richiesto dall’Ente di decentramento regionale di
+Trieste;
+
+
+          Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28.12.2026
+              Preso atto che in data 28.01.2026 lo Studio Cappella s.r.l. di Gorizia ha redatto il
+progetto di fattibilità tecnica ed economica aggiornato dei lavori di sistemazione e manutenzione
+straordinaria del corso d’acqua rio Dolina;
+              Vista la deliberazione giuntale n. 20 del 11.02.2026 di approvazione del progetto di
+fattibilità tecnica ed economica aggiornato dei lavori di sistemazione e manutenzione straordinaria
+del corso d’acqua rio Dolina, redatto dallo Studio Cappella s.r.l. di Gorizia, con il seguente quadro
+economico:
+A) LAVORI IN APPALTO                                                                in euro
+A.1 Lavori a base d’asta                                                    144.301,00
+A.2 Attuazione Piani della Sicurezza (D.lgs. 81/08)                           5.239,95
+    Sommano per lavori (TOTALE A)                                                        149.540,95
+    SOMME A DISPOSIZIONE
+B                                                                                   in euro
+    DELL'AMMINISTRAZIONE
+B.1 I.V.A. 22% su A)                                                         32.899,01
+B.2 Spese tecniche                                                           22.431,14
+B.3 Fondo ex art. 45 D.Lgs. 36/2023                                           2.990,82
+B.4 Rilievi accertamenti indagini                                             1.500,00
+B.5 Sorveglianza archeologica                                                 2.500,00
+B.6 Espropri e occupazioni                                                    3.000,00
+B.7 Imprevisti                                                                5.138,08
+    Totale somme a disposizione (TOTALE B)                                                70.459,05
+    TOTALE COMPLESSIVO A) + B)                                                           220.000,00
+             Tenuto conto del parere tecnico favorevole e nulla osta all’esecuzione dei lavori di
+sistemazione e manutenzione straordinaria del corso d’acqua rio Dolina, rilasciato dall’Ente di
+decentramento regionale di Trieste con nota prot.n. 0002362/P di data 17.04.2026;
+             Preso atto:
+             − del decreto n. 2580/AMB del 18.06.2019 del Responsabile di Posizione Organizzativa
+del Servizio difesa del suolo della Direzione centrale ambiente ed energia della Regione Autonoma
+Friuli Venezia Giulia sulla base del quale è stata è rilasciata l’autorizzazione idraulica ai sensi della
+L.R. 29.04.2015, n.11, per le opere di straordinaria manutenzione del rio Dolina, progettate dallo
+Studio Cappella s.r.l., per conto del Comune di San Dorligo della Valle-Dolina;
+             − altresì della successiva nota prot.n. 0292780/P/GEN del 14.04.2025 del Servizio
+difesa del suolo della Direzione centrale difesa dell'ambiente, energia e sviluppo sostenibile della
+Regione Autonoma Friuli Venezia Giulia, relativa all'autorizzazione idraulica rilasciata con il predetto
+decreto n. 2580/AMB del 18.06.2019, con la quale, a seguito dell'istruttoria tecnica sulla
+documentazione progettuale aggiornata, è stato accertato che l'intervento mantiene invariate le
+caratteristiche tecniche e idrauliche rispetto a quello originariamente autorizzato, essendo state
+apportate esclusivamente modifiche agli aspetti economici mediante aggiornamento dei prezzi
+delle lavorazioni, e che, conseguentemente, non risulta necessario il rilascio di una nuova
+autorizzazione idraulica, essendo stata espressamente confermata l'attualità dell'autorizzazione già
+rilasciata con il citato decreto n. 2580/AMB del 18.06.2019;
+             Rilevato che:
+             − il Direttore del Servizio pianificazione paesaggistica, territoriale e strategica della
+Direzione centrale infrastrutture e territorio della Regione Autonoma Friuli Venezia Giulia con
+decreto n. 61872/GRFVG di data 04.12.2024 ha autorizzato - ai sensi dell’articolo 11, comma 5, del
+D.P.R. 31/2017 e dell’articolo 146 del D.Lgs. 22 gennaio 2004, n. 42, e ss.mm.ii. - la realizzazione
+delle opere relative al progetto di “Sistemazione e manutenzione straordinaria del corso d’acqua
+Rio Dolina sulle ppccnn 1102/2, 1192/2, 1193, 1102/5, 2862/1 - Fg 3 in Comune di San Dorligo
+della Valle – Dolina”;
+            − il Direttore del Servizio pianificazione paesaggistica, territoriale e strategica della
+
+          Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28.12.2026
+Direzione centrale infrastrutture e territorio della Regione Autonoma Friuli Venezia Giulia con
+decreto n. 11843/GRFVG di data 06.03.2026 ha autorizzato - ai sensi dell’articolo 11, comma 5, del
+D.P.R. 31/2017 e dell’articolo 146 del D.Lgs. 22 gennaio 2004, n. 42, e ss.mm.ii. - la realizzazione
+delle opere relative al progetto di “Sistemazione e manutenzione straordinaria del corso d’acqua
+Rio Dolina. pp.cc.nn. 1102/2, 1192/2, 1193, 1102/5, 2862/1 Foglio/i 3 San Dorligo della Valle.
+Aggiornamento progetto autorizzato con decreto n. 61872/GRFVG del 04.12.2024”;
+            Preso atto che in data 29.10.2026 lo Studio Cappella s.r.l. di Gorizia ha redatto il
+progetto esecutivo dei lavori di sistemazione e manutenzione straordinaria del corso d’acqua rio
+Dolina, con il seguente quadro economico di spesa:
+A) LAVORI IN APPALTO                                                                   in euro
+A.1 Lavori soggetti a ribasso                                                 144.000,74
+A.2 Attuazione Piani della Sicurezza (D.lgs. 81/08)                             6.308,59
+    Sommano per lavori (TOTALE A)                                                            150.309,33
+    SOMME A DISPOSIZIONE
+B                                                                                      in euro
+    DELL'AMMINISTRAZIONE
+B.1 I.V.A. 22% su A)                                                            33.068,05
+B.2 Spese tecniche                                                              22.546,40
+B.3 Fondo ex art. 45 D.Lgs. 36/2023                                              3.006,19
+B.4 Rilievi accertamenti indagini                                                1.500,00
+B.5 Sorveglianza archeologica                                                    2.500,00
+B.6 Espropri e occupazioni                                                       2.000,00
+B.7 Imprevisti                                                                   5.070,03
+    Totale somme a disposizione (TOTALE B)                                                    69.690,67
+    TOTALE COMPLESSIVO A) + B)                                                               220.000,00
+            Vista la determinazione n. 958 di data 23.11.2026 di affidamento all’ing. Andrea De
+Franceschi di Trieste del il servizio di verifica, ai sensi dell’articolo 42 del D.Lgs. 31 marzo 2023 n. 36,
+e ss.mm.ii., degli elaborati progettuali attinenti agli aspetti geotecnici e strutturali del progetto
+esecutivo dei lavori di sistemazione e manutenzione straordinaria del corso d’acqua rio Dolina,
+nonché di aggiornamento del seguente quadro economico di spesa:
+A)    LAVORI IN APPALTO                                                                in euro
+A.1   Lavori soggetti a ribasso                                                144.000,74
+A.2   Attuazione Piani della Sicurezza (D.lgs. 81/08)                            6.308,59
+      Sommano per lavori (TOTALE A)                                                          150.309,33
+B     SOMME A DISPOSIZIONE DELL'AMMINISTRAZIONE                                        in euro
+B.1   I.V.A. 22% su A)                                                           32.068,05
+B.2   Spese tecniche                                                             22.546,40
+B.3   Fondo ex art. 45 D.Lgs. 36/2023                                             3.006,19
+B.4   Rilievi accertamenti indagini                                               1.500,00
+B.5   Sorveglianza archeologica                                                   2.500,00
+B.6   Espropri e occupazioni                                                      2.000,00
+B.7   Imprevisti                                                                  4.308,75
+B.8   Servizi verifica progetto strutturale                                         761,28
+      Totale somme a disposizione (TOTALE B)                                                  69.690,67
+      TOTALE COMPLESSIVO A) + B)                                                             220.000,00
+            Vista la deliberazione giuntale n. 146 del 22.12.2026 con la quale è stato approvato il
+progetto esecutivo per i lavori di sistemazione e manutenzione straordinaria del corso d’acqua rio
+Dolina, con il quadro economico precedentemente citato;
+            Vista la determinazione n. 1131 di data 22.12.2026 con cui sono state impegnate le
+
+           Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28.12.2026
+spese per la realizzazione dell’opera in oggetto ed è stato approvato il cronoprogramma finanziario;
+              Atteso che si è reso opportuno dopo l’approvazione del progetto esecutivo avviare la
+procedura di scelta del contraente per la realizzazione dei lavori;
+              Ritenuto di procedere, in considerazione dell’importo a base dell’affidamento, con
+l’avvio di una procedura negoziata ai sensi dell’articolo 50, comma 1, lettera c) del D.Lgs. 31 marzo
+2023 n. 36, “Codice dei contratti pubblici in attuazione dell’articolo 1 della legge 21 giugno 2022, n.
+78, recante delega al Governo in materia di contratti pubblici”, e ss.mm.ii.;
+              Considerato che la procedura negoziata verrà regolata dalla lettera di invito
+appositamente predisposta mediante la piattaforma di e-procurement eAppalti FVG;
+              Ritenuto di assicurare che la documentazione progettuale, i documenti di gara e i
+relativi allegati saranno resi disponibili ai soggetti partecipanti, telematicamente, sulla piattaforma
+di e- procurement eAppalti FVG ai sensi dell’articolo 29 del D.Lgs. 31 marzo 2023 n. 36, e
+ss.mm.ii.;
+              Visti:
+              - l’art. 29, comma 1, del D.Lgs. 31 marzo 2023 n. 36 “Codice dei contratti pubblici in
+attuazione dell’articolo 1 della legge 21 giugno 2022, n. 78, recante delega al Governo in materia di
+contratti pubblici”, e ss.mm.ii., che dispone che tutte le comunicazioni e gli scambi di informazioni di
+cui al codice sono eseguiti, in conformità con quanto disposto dal codice dell’amministrazione digitale
+di cui al decreto legislativo 7 marzo 2005, n. 82, tramite le piattaforme dell’ecosistema nazionale di
+approvvigionamento digitale (e-procurement), costituito dalle piattaforme e dai servizi digitali
+infrastrutturali abilitanti la gestione del ciclo di vita dei contratti pubblici e, per quanto non previsto
+dalle predette piattaforme, mediante l’utilizzo del domicilio digitale ovvero, per le comunicazioni tra
+pubbliche amministrazioni, ai sensi dell’articolo 47 del codice dell’amministrazione digitale, di cui al
+decreto legislativo n. 82 del 2005;
+              - l’art. 62, comma 1, del D.Lgs. 31 marzo 2023 n. 36, e ss.mm.ii., con il quale si
+stabilisce che tutte le stazioni appaltanti, fermi restando gli obblighi di utilizzo di strumenti di acquisto
+e di negoziazione previsti dalle vigenti disposizioni in materia di contenimento della spesa, possono
+procedere direttamente e autonomamente all'acquisizione di forniture e servizi di importo non
+superiore alle soglie previste per gli affidamenti diretti ovvero di importo inferiore a 140.000 euro, e
+all’affidamento di lavori d’importo pari o inferiore a 500.000 euro, nonché attraverso l'effettuazione di
+ordini a valere su strumenti di acquisto messi a disposizione dalle centrali di committenza qualificate
+e dai soggetti aggregatori;
+              Atteso che l’art. 1, comma 450, della legge 27 dicembre 2006, n. 296, come modificato
+dalla legge 28 dicembre 2015, n. 208 e dalla legge 30 dicembre 2018, n. 145, prevede l’obbligo
+per le amministrazioni pubbliche di ricorrere al mercato elettronico della pubblica amministrazione
+(MEPA) o ad altri strumenti telematici di negoziazione per gli acquisti di beni e servizi di importo
+pari o superiore a 5.000 euro e inferiori alla soglia di rilievo comunitario;
+             Richiamato il disposto dell’articolo 50, comma 1 del D.Lgs. 31 marzo 2023 n. 36, “Codice
+dei contratti pubblici in attuazione dell’articolo 1 della legge 21 giugno 2022, n. 78, recante delega al
+Governo in materia di contratti pubblici”, e ss.mm.ii., che recita:
+“(…) le stazioni appaltanti procedono all'affidamento dei contratti di lavori, servizi e forniture di
+importo inferiore alle soglie di cui all'articolo 14 con le seguenti modalità:
+       a) (…);
+       b) (…);
+       c) procedura negoziata senza bando, previa consultazione di almeno cinque operatori
+           economici, ove esistenti, individuati in base a indagini di mercato o tramite elenchi di
+           operatori economici, per i lavori di importo pari o superiore a 150.000 euro e inferiore a 1
+           milione di euro;”;
+             Appurato che l’Allegato I.1 al D.Lgs. 31 marzo 2023 n. 36, e ss.mm.ii., definisce,
+all’articolo 3, comma 1, lettera h), la procedura negoziata come “le procedure di affidamento in cui
+le stazioni appaltanti e gli enti concedenti consultano gli operatori economici da loro scelti e
+negoziano con uno o più di essi le condizioni del contratto;”;
+
+           Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28.12.2026
+              Predisposto a tal fine un uno schema della lettera d’invito ed i modelli allegati
+stabilendo il criterio di aggiudicazione sulla base dell’offerta del prezzo più basso, come previsto
+dall’articolo 50 del D.Lgs. 31 marzo 2023, n. 36, e ss.mm.ii.;
+              Richiamata la giurisprudenza europea e nazionale in materia di interesse
+transfrontaliero certo, che individua quale criterio principale per l’accertamento della sussistenza
+dello stesso il valore dell’appalto, da intendersi come prossimità dell’importo dell’affidamento alle
+soglie di rilevanza comunitarie;
+              Ritenuto, all’esito dell’istruttoria svolta dall’amministrazione, di escludere la sussistenza
+di un interesse transfrontaliero certo in quanto:
+              - l’importo dell’affidamento risulta assai inferiore alla soglia di rilevanza comunitaria per
+gli appalti di lavori pubblici di cui all’art. 14 del D.Lgs. 31 marzo 2023, n. 36, e ss.mm.ii.;
+              - le caratteristiche tecniche dell’appalto e del settore di riferimento (struttura del
+mercato, sue dimensioni e prassi commerciali in esso praticate) inducono a ritenere che le imprese
+nell’esecuzione dell’appalto oggetto di affidamento utilizzino soluzioni standardizzate;
+              - in merito ai precedenti affidamenti affidati dall’ente centro di costo non si è rilevata
+alcuna manifestazione di interesse o istanza presentata da operatori ubicati in altri Stati membri,
+come da documentazione agli atti;
+              Precisato che:
+              - al fine di avviare la procedura negoziata per l’affidamento dei lavori in parola, la
+Stazione appaltante deve preliminarmente selezionare gli operatori economici da invitare, la cui
+individuazione deve avvenire ai sensi dell’art. 1, comma 1, dell’Allegato II.1 “ […] sulla base di
+indagini di mercato o tramite elenchi di operatori economici, nel rispetto del criterio di rotazione
+degli affidamenti di cui all’articolo 49 del codice.”;
+            - gli operatori economici da invitarsi verranno individuati all’interno dell’Albo degli
+Operatori Economici presente sulla piattaforma di eAppalti FVG, mediante l’applicazione dei criteri
+oggettivi da indicarsi nella presente decisione a contrarre;
+            Atteso che in applicazione del principio di rotazione di cui all’art. 49 del D.Lgs. 31
+marzo 2023, n. 36, e ss.mm.ii., non sarà invitato alla procedura in oggetto l’operatore economico
+“uscente”, come tali intendendosi l’operatore economico che nel quadro degli affidamenti
+sottosoglia espletati dall’Ente comunale Centro di costo sia risultato affidatario dell’ultima
+commessa rientrante nella stessa categoria di opere, per quanto concerne la categoria prevalente
+di lavorazioni;
+            Rilevato che, in applicazione dei principi di non discriminazione, parità di trattamento,
+proporzionalità, trasparenza e concorrenza, gli operatori economici da invitarsi, in numero non
+inferiore a 5 (cinque) saranno selezionati nell’Elenco degli Operatori Economici istituito presso la
+piattaforma eAppaltiFVG mediante i seguenti criteri oggettivi, elencati secondo il loro progressivo
+ordine di applicazione:
+            a) il possesso della certificazione SOA per la categoria OS8, classifica I o superiori;
+            b) l’indicazione in sede di iscrizione all’Albo dell’interesse ad operare nell’area
+geografica della provincia di Trieste;
+            c) l’iscrizione alle white-list della Prefettura di competenza in corso di validità o per la
+quale sia stato richiesto tempestivamente il rinnovo;
+            Preso atto che l’articolo 3, comma quarto, dell’Allegato II.1 del D.Lgs. 31 marzo 2023,
+n. 36, e ss.mm.ii., prevede che “Il sorteggio o altri metodi di estrazione casuale dei nominativi
+sono consentiti solo in casi eccezionali in cui il ricorso ai criteri di cui al primo periodo è impossibile
+o comporta per la stazione appaltante oneri assolutamente incompatibili con il celere svolgimento
+della procedura”;
+           Ritenuto di riservarsi, qualora a seguito dell’applicazione dei criteri sopra indicati il
+numero di operatori risultante sia superiore a 5, di ricorrere al sorteggio mediante l’utilizzo di un
+software randomizzatore, al fine di selezionare 5 operatori economici da invitare alla procedura in
+oggetto, al fine di garantire il celere svolgimento della procedura in conformità con il termine
+massimo di 3 mesi previsto dall’Allegato I.3 del D.Lgs. 31 marzo 2023, n. 36, e ss.mm.ii.;
+
+          Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28.12.2026
+             Tenuto conto che in presenza di un numero di operatori risultanti pari o inferiori a 5, di
+invitare tutti gli operatori;
+             Preso atto che i criteri di selezione sopra descritti rispondano ai principi cardine sanciti
+dal D.Lgs. 31 marzo 2023, n. 36, e ss.mm.ii., quali:
+             - principio del risultato di cui all’art. 1;
+             - principio della fiducia di cui all’art. 2;
+             - principio dell’accesso al mercato di cui all’art. 3;
+             - principio dell’autonomia contrattuale di cui all’art. 8;
+             Rilevato che il Responsabile unico del progetto elaborerà l’elenco degli operatori
+economici da invitare alla procedura negoziata, individuati in applicazione dei criteri sopra stabiliti;
+             Atteso che in conformità all’art. 50, comma 2-bis, del D.Lgs. 31 marzo 2023, n. 36, e
+ss.mm.ii., si procederà alla pubblicazione sul sito istituzionale dell’ente centro di costo di un avviso
+dell’avviso della consultazione degli operatori economici;
+             Vista la legge 23.12.2005 n. 266, e in particolare l’art. 1, comma 65, che pone le spese
+di funzionamento dell’Autorità per la Vigilanza sui Contratti Pubblici di Lavori, Servizi e Forniture a
+carico del mercato di competenza per la parte non coperta dal finanziamento a carico del bilancio
+dello stato;
+             Visto l’art. 1, comma 67 della stessa legge 23.12.2005 n. 266, il quale dispone che
+l’Autorità per la Vigilanza sui Contratti Pubblici di Lavori, Servizi e Forniture (ora Autorità Nazionale
+Anticorruzione ANAC), ai fini della copertura dei costi relativi al proprio finanziamento, determina
+annualmente l’ammontare delle contribuzioni dovute ai soggetti, pubblici e privati, sottoposti alla
+sua vigilanza, nonché le relative modalità di riscossione;
+             Vista la delibera dell’Autorità Nazionale Anticorruzione ANAC n. 524 del 22 dicembre
+2025 sulle modalità della contribuzione sopra richiamata per l’anno 2024;
+             Preso atto che la quota contributiva per le stazioni appaltanti per gli importi stimati
+dell’appalto uguali o maggiori a 150.000 euro e inferiori a 300.000 euro è stata fissata per il 2026
+nell’importo di 250,00 euro, mentre gli operatori economici la quota è pari a 18,00 euro;
+             Visto il D.Lgs. 31 marzo 2023, n. 36, e ss.mm.ii.;
+             Visto il D.Lgs. 18 agosto 2000, n. 267 e ss.mm.ii.;
+             Visto l'art. 107, comma 3, del D.Lgs. 18 agosto 2000, n. 267 e ss.mm.ii., il quale
+prevede che sono attribuiti ai responsabili di servizio tutti i compiti di attuazione degli obiettivi e
+dei programmi definiti con gli atti di indirizzo adottati dall'organo politico;
+             Visto il decreto del Sindaco n. GEN-DSIN-2024-12-P/3-4/S-PER dd. 14.10.2024 e il
+decreto del Sindaco n. GEN-DSIN-2025-1-P/3-4/S-PER dd. 21.02.2025, n. GEN-DSIN-2025-7-P/3-
+4/S-PER dd. 01.08.2025 e n. GEN-DSIN-2026-11-P/3-4/S-PER dd. 10.09.2026 in materia di
+conferimento degli incarichi di posizione organizzativa ai responsabili delle PP.OO.;
+             Visto il bilancio di previsione 2026 – 2027 - 2028;
+             Visto il regolamento di contabilità comunale;
+             Visto lo Statuto comunale;
+                                                 DETERMINA
+per le motivazioni espresse nel preambolo del provvedimento che fanno parte integrante del
+presente dispositivo:
+             1) di procedere all’affidamento dei lavori di sistemazione e manutenzione straordinaria
+del corso d’acqua rio Dolina, a mezzo di procedura negoziata senza bando ai sensi dell’articolo 50,
+comma 1, lettera c) del D.Lgs. 31 marzo 2023 n. 36, e ss.mm.ii., e di utilizzare a tal fine per la
+richiesta dell’offerta (RdO) la piattaforma degli appalti eAppaltiFVG, messa a disposizione dalla
+Regione Autonoma Friuli Venezia Giulia per svolgere gare telematiche;
+             2) di stabilire, ai sensi dell'art. 5, comma 1, lett. a), dell'Allegato I.7 al D.Lgs. 31 marzo
+2023 n. 36, e ss.mm.ii., che il presente appalto sia stipulato con corrispettivo a misura;
+             3) di stabilire che la procedura di affidamento dei lavori venga gestita interamente sulla
+
+          Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28.12.2026
+piattaforma di e-procurement eAppaltiFVG in ottemperanza a quanto disposto dall’articolo 29 del
+D.Lgs. 31 marzo 2023 n. 36, e ss.mm.ii.;
+              4) di definire i seguenti criteri oggettivi per la selezione dall’elenco presente sulla
+piattaforma eAppaltiFVG degli operatori economici da invitare alla procedura, elencati secondo
+l’ordine progressivo di applicazione:
+                  a) il possesso della certificazione SOA per la categoria OS8, classifica I o superiori;
+                  b) l’indicazione in sede di iscrizione all’Albo dell’interesse ad operare nell’area
+                       geografica della provincia di Trieste;
+                  c) l’iscrizione alle white-list della Prefettura di competenza in corso di validità o per
+                       la quale sia stato richiesto tempestivamente il rinnovo;
+              5) di riservarsi, qualora a seguito dell’applicazione dei criteri sopra indicati il numero di
+operatori sia superiore a 5, di ricorrere al sorteggio, selezionando 5 operatori economici mediante
+l’utilizzo di un software randomizzatore, al fine di garantire il celere svolgimento della procedura in
+conformità con il termine massimo di 3 mesi previsto dall’Allegato I.3 del D.Lgs. 31 marzo 2023 n.
+36, e ss.mm.ii.;
+              6) di dare atto che in conformità all’art. 50, comma 2-bis del D.Lgs. 31 marzo 2023 n.
+36, e ss.mm.ii., si procederà alla pubblicazione sul sito istituzionale dell’ente di un avviso dell’avvio
+della consultazione degli operatori economici;
+              7) di approvare lo schema di lettera di invito, con i correlati modelli di dichiarazione,
+conservati agli atti dell’ufficio, quali parte integrante e sostanziale della presente procedura;
+              8) di dare atto che il presente atto costituisce decisione a contrarre ai sensi
+dell’articolo 17, comma 1 del D.Lgs. 31 marzo 2023 n. 36, e ss.mm.ii.;
+              9) di assicurare che la documentazione progettuale, i documenti di gara e i relativi
+allegati siano disponibili ai soggetti partecipanti, in forma telematica sulla piattaforma di e-
+procurement eAppaltiFVG;
+              10) di dare atto che l’importo di 250,00 euro a favore dell’Autorità Nazionale
+Anticorruzione ANAC, è stato impegnato con determinazione n. n. 1131 di data 22.12.2026 –
+impegno n. 794/2026;
+              11) di dare atto che l’importo di 250,00 euro a favore dell’Autorità Nazionale
+Anticorruzione ANAC verrà liquidato con apposito proprio atto di liquidazione successivamente
+all’emissione del prossimo bollettino MAV intestato a questa stazione appaltante;
+              12) di approvare il seguente quadro economico dell’opera, inserendo l’importo di
+250,00 euro a favore dell’Autorità Nazionale Anticorruzione ANAC con la creazione della voce B.9
+Contributo di gara ANAC:
+A) LAVORI IN APPALTO                                                                  in euro
+A.1 Lavori soggetti a ribasso                                                144.000,74
+A.2 Attuazione Piani della Sicurezza (D.lgs. 81/08)                            6.308,59
+    Sommano per lavori (TOTALE A)                                                          150.309,33
+    SOMME A DISPOSIZIONE
+B                                                                                     in euro
+    DELL'AMMINISTRAZIONE
+B.1 I.V.A. 22% su A)                                                           33.068,05
+B.2 Spese tecniche                                                             22.546,40
+B.3 Fondo ex art. 45 D.Lgs. 36/2023                                             3.006,19
+B.4 Rilievi accertamenti indagini                                               1.500,00
+B.5 Sorveglianza archeologica                                                   2.500,00
+B.6 Espropri e occupazioni                                                      2.000,00
+B.7 Imprevisti                                                                  4.058,75
+B.8 Servizi verifica progetto strutturale                                         761,28
+B.9 Contributo di gara ANAC                                                       250,00
+    Totale somme a disposizione (TOTALE B)                                                   69.690,67
+          Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28.12.2026
+    TOTALE COMPLESSIVO A) + B)                                                           220.000,00
+             13) di dare atto che è stata accertata l’inesistenza di un interesse transfrontaliero certo
+ai sensi dell’articolo 48, comma 2 del D.Lgs. 31 marzo 2023, n. 36, e ss.mm.ii.
+
+                                                                Il Responsabile
+                                                            F.to Dott. Mitja Lovriha
+
+
+
+
+          Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28.12.2026
+               COMUNE DI S. DORLIGO DELLA VALLE – OBČINA DOLINA
+                                                    (TRIESTE – TRST)
+
+
+
+
+     N.RO DETERMINA                   DATA                    PROPOSTA DA                 DATA ESECUTIVITA’
+                                                        AREA LAVORI PUBBLICI,
+                                                        AMBIENTE E CULTURA -
+         1141                  28/12/2026              ODDELEK ZA INVESTICIJE,
+                                                                                             28/12/2026
+                                                         OKOLJE IN KULTURO
+
+
+
+OGGETTO: LAVORI DI SISTEMAZIONE E MANUTENZIONE STRAORDINARIA DEL CORSO
+D’ACQUA RIO DOLINA. DECISIONE A CONTRARRE: AFFIDAMENTO DEI LAVORI
+MEDIANTE PROCEDURA NEGOZIATA CON RICHIESTA DI OFFERTA (R.D.O.) SUL
+PORTALE eAppaltiFVG.
+
+
+
+
+Ai sensi dell’art. 151, comma 4° del D.Lgs. 267 dd. 18.08.2000, si appone il visto di regolarità
+contabile e l’attestazione della copertura finanziaria.
+
+                                                                              IL/LA RESPONSABILE
+                                                                           DELL’UFFICIO RAGIONERIA
+                                                                         (F.to Dott.ssa Martina Kosmina)
+
+
+
+
+Riferimento pratica finanziaria: 2026/1138
+
+
+
+
+            Comune di San Dorligo della Valle - Občina Dolina – Determina n. 1141 del 28/12/2026
+               COMUNE DI S. DORLIGO DELLA VALLE – OBČINA DOLINA
+                                                     (TRIESTE – TRST)
+
+
+
+
+    N.RO DETERMINA                    DATA                    PROPOSTA DA                 DATA ESECUTIVITA’
+                                                        AREA LAVORI PUBBLICI,
+                                                        AMBIENTE E CULTURA -
+         1141                 28/12/2026               ODDELEK ZA INVESTICIJE,
+                                                                                             28/12/2026
+                                                         OKOLJE IN KULTURO
+
+
+
+OGGETTO: LAVORI DI SISTEMAZIONE E MANUTENZIONE STRAORDINARIA DEL CORSO
+D’ACQUA RIO DOLINA. DECISIONE A CONTRARRE: AFFIDAMENTO DEI LAVORI
+MEDIANTE PROCEDURA NEGOZIATA CON RICHIESTA DI OFFERTA (R.D.O.) SUL
+PORTALE eAppaltiFVG.
+
+
+                                 CERTIFICATO DI PUBBLICAZIONE
+
+Il/La sottoscritto/a impiegato/a responsabile certifica che copia della presente determina viene
+pubblicata all’Albo Pretorio on line il 31/12/2026 e vi rimarrà per 15 (quindici) giorni consecutivi,
+fino al 15/01/2027.
+
+Dolina, 31/12/2026                                      L’IMPIEGATO/A RESPONSABILE
+                                                              F.to Marko De Luisa
+
+
+
+
+È copia conforme all’originale firmato digitalmente.
+
+
+
+
+           Comune di San Dorligo della Valle - Občina Dolina - Determinazione n. 1141 del 28/12/2026
+

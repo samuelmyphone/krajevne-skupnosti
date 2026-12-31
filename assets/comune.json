@@ -3,7 +3,7 @@
   "albo": {
    "ok": true,
    "aggiornato": "2026-12-31",
-   "voci": 18
+   "voci": 19
   },
   "rss": {
    "ok": true,
@@ -19,13 +19,32 @@
  "meteo": [
   {
    "level": "yellow",
-   "sl": "Dež",
-   "it": "Pioggia",
-   "onset": "2026-12-31T06:00:00+00:00",
-   "expires": "2026-12-31T11:59:00+00:00"
+   "sl": "Veter",
+   "it": "Vento",
+   "onset": "2027-01-01T15:00:00+00:00",
+   "expires": "2027-01-02T05:59:00+00:00"
   }
  ],
  "albo": [
+  {
+   "id": "albo-10184155",
+   "src": "albo",
+   "cat": "lavori",
+   "tipo_sl": "Odločba",
+   "tipo_it": "Determinazione",
+   "tipologia": "Determinazioni dirigenziali",
+   "num": "1141/2026",
+   "it": "Lavori di sistemazione e manutenzione straordinaria del corso d’acqua rio Dolina. Decisione a contrarre: affidamento dei lavori mediante procedura negoziata con richiesta di offerta (r.d.o.) sul portale eappaltifvg.",
+   "sl": "",
+   "date": "2026-12-31",
+   "until": "2027-01-15",
+   "svet": [
+    "a"
+   ],
+   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
+   "fase": "affidamento",
+   "txt": "arhiv/akti/2026/2026-12-31_determinazione_1141-2026_lavori-di-sistemazione-e-manutenzione-straordinari.txt"
+  },
   {
    "id": "albo-10182109",
    "src": "albo",
