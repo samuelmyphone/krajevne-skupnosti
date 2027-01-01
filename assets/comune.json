@@ -3,7 +3,7 @@
   "albo": {
    "ok": true,
    "aggiornato": "2027-01-01",
-   "voci": 18
+   "voci": 16
   },
   "rss": {
    "ok": true,
@@ -13,10 +13,17 @@
   "meteo": {
    "ok": true,
    "aggiornato": "2027-01-01",
-   "voci": 2
+   "voci": 3
   }
  },
  "meteo": [
+  {
+   "level": "orange",
+   "sl": "Veter",
+   "it": "Vento",
+   "onset": "2027-01-03T00:00:00+00:00",
+   "expires": "2027-01-03T22:59:00+00:00"
+  },
   {
    "level": "yellow",
    "sl": "Veter",
@@ -297,30 +304,6 @@
    "txt": "arhiv/akti/2026/2026-12-21_delibera-di-giunta_144-2026_lavori-di-riqualificazione-del-centro-della-frazio.txt"
   },
   {
-   "id": "albo-10158649",
-   "src": "albo",
-   "cat": "viabilita",
-   "tipo_sl": "Odredba",
-   "tipo_it": "Ordinanza",
-   "tipologia": "Ordinanze dirigenziali",
-   "num": "90/2026",
-   "it": "Ordinanza temporanea in linea di viabilita’ - limitazione della circolazione su un tratto di strada comunale nel centro abitato di Bagnoli della Rosandra - Boljunec tra i civv. 333 e 414 per la sostituzione di un cavo aereo della rete elettrica",
-   "sl": "Začasna prometna ureditev - omejitev prometa na odseku občinske v Boljuncu med h. št. 333 in 414 zaradi zamenjave zračnega kabla električnega omrežja",
-   "date": "2026-12-18",
-   "until": "2027-01-01",
-   "svet": [
-    "b"
-   ],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "sint": {
-    "h_it": "Bagnoli della Rosandra: limitazioni alla circolazione",
-    "h_sl": "Boljunec: omejitev prometa",
-    "m_it": "Sostituzione di un cavo aereo della rete elettrica",
-    "m_sl": "Zaradi zamenjave zračnega kabla električnega omrežja"
-   },
-   "txt": "arhiv/akti/2026/2026-12-18_ordinanza_90-2026_ordinanza-temporanea-in-linea-di-viabilita-limitaz.txt"
-  },
-  {
    "id": "albo-10157547",
    "src": "albo",
    "cat": "avvisi",
@@ -334,23 +317,6 @@
    "until": "2027-01-02",
    "svet": [],
    "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612"
-  },
-  {
-   "id": "albo-10154355",
-   "src": "albo",
-   "cat": "lavori",
-   "tipo_sl": "Odločba",
-   "tipo_it": "Determinazione",
-   "tipologia": "Determinazioni dirigenziali",
-   "num": "1081/2026",
-   "it": "Determinazione n. 999 del 27 novembre 2026 per l’affidamento di lavori di manutenzione straordinaria alla ditta mg group s.r.l.: modifica obbligazione giuridica di spesa.",
-   "sl": "",
-   "date": "2026-12-17",
-   "until": "2027-01-01",
-   "svet": [],
-   "url": "https://www.comune.san-dorligo-della-valle.ts.it/it/albo-pretorio-3612",
-   "fase": "affidamento",
-   "txt": "arhiv/akti/2026/2026-12-17_determinazione_1081-2026_determinazione-n-999-del-27-novembre-2026-per-laff.txt"
   },
   {
    "id": "albo-10067196",
