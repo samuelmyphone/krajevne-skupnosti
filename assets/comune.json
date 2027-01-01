@@ -2,17 +2,17 @@
  "stato": {
   "albo": {
    "ok": true,
-   "aggiornato": "2026-12-31",
+   "aggiornato": "2027-01-01",
    "voci": 18
   },
   "rss": {
    "ok": true,
-   "aggiornato": "2026-12-31",
+   "aggiornato": "2027-01-01",
    "voci": 19
   },
   "meteo": {
    "ok": true,
-   "aggiornato": "2026-12-31",
+   "aggiornato": "2027-01-01",
    "voci": 2
   }
  },
