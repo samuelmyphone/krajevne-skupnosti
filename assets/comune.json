@@ -13,7 +13,7 @@
   "meteo": {
    "ok": true,
    "aggiornato": "2027-01-02",
-   "voci": 2
+   "voci": 4
   }
  },
  "meteo": [
@@ -22,14 +22,28 @@
    "sl": "Veter",
    "it": "Vento",
    "onset": "2027-01-03T00:00:00+00:00",
-   "expires": "2027-01-03T22:59:00+00:00"
+   "expires": "2027-01-03T23:59:00+00:00"
   },
   {
    "level": "yellow",
    "sl": "Dež",
    "it": "Pioggia",
+   "onset": "2027-01-02T09:00:00+00:00",
+   "expires": "2027-01-02T23:59:00+00:00"
+  },
+  {
+   "level": "yellow",
+   "sl": "Veter",
+   "it": "Vento",
    "onset": "2027-01-02T18:00:00+00:00",
    "expires": "2027-01-02T23:59:00+00:00"
+  },
+  {
+   "level": "yellow",
+   "sl": "Dež",
+   "it": "Pioggia",
+   "onset": "2027-01-03T00:00:00+00:00",
+   "expires": "2027-01-03T05:59:00+00:00"
   }
  ],
  "albo": [
